@@ -1,0 +1,41 @@
+.hit-confirmation-container {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 100;
+}
+
+.hit-confirmation {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: center;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  text-shadow: 0 0 8px rgba(0, 0, 0, 0.8);
+  white-space: nowrap;
+}
+
+.hit-confirmation.standard .confirmation-text {
+  color: #00ff00;
+  font-size: 32px;
+  text-shadow: 0 0 8px #00ff00;
+}
+
+.hit-confirmation.critical .confirmation-text {
+  color: #ffff00;
+  font-size: 40px;
+  text-shadow: 0 0 12px #ffff00;
+}
+
+.hit-confirmation.killing .killing-text {
+  color: #ff4444;
+  font-size: 48px;
+  font-weight: 900;
+  text-shadow:
+    0 0 20px #ff0000,
+    0 0 40px #ff0000;
+  letter-spacing: 2px;
+}

@@ -1,0 +1,19 @@
+#!/bin/sh
+
+# Run TypeScript type checking
+bunx tsc --noEmit || {
+  echo ""
+  echo "❌ TypeScript type check failed!"
+  echo "💡 Fix the type errors before committing"
+  echo ""
+  exit 1
+}
+
+# Run biome check and capture output
+bunx biome ci . --error-on-warnings || {
+  echo ""
+  echo "❌ biome ci failed!"
+  echo "💡 Try running: bun check or bun check:fix"
+  echo ""
+  exit 1
+}
